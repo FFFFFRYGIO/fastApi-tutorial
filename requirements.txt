@@ -1,7 +1,7 @@
-fastapi~=0.165.0
+fastapi~=0.167.0
 uvicorn
-sqlalchemy~=2.1.9
-passlib~=1.9.5
+sqlalchemy~=2.1.10
+passlib~=1.9.6
 bcrypt
 python-jose
 python-multipart
